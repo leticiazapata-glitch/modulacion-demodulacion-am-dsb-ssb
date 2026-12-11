@@ -33,7 +33,7 @@ Al modular una portadora de $454\text{ kHz}$ con una sinusoide de información d
 
 | Señal Portadora (`Oscil.`) | Señal Moduladora (`NFin`) | Señal Modulada AM (`AMout`) |
 | :---: | :---: | :---: |
-| ![Portadora AM](img/01_portadora_am.png) | ![Moduladora AM](img/02_moduladora_am.png) | ![Modulada AM](img/03_senal_modulada_am.png) |
+| ![Portadora AM](img/01_portadora_am.png) | ![Moduladora AM](02_moduladora_am.png) | ![Modulada AM](img/03_senal_modulada_am.png) |
 
 ### 2. Efecto del Índice de Modulación ($m$)
 El grado de modulación experimental se calculó directamente sobre la envolvente en `AMout` mediante:
